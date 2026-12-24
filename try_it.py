@@ -6,4 +6,3 @@ def test_function() -> str:
 task_registry = TaskRegistry()
 task_registry.register("test", test_function)
 print(task_registry.run("test"))
-print(task_registry.run("tet"))
