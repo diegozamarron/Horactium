@@ -1,4 +1,5 @@
 # Horactium
+[![CI](https://github.com/diegozamarron/Horactium/actions/workflows/ci.yml/badge.svg)](https://github.com/diegozamarron/Horactium/actions/workflows/ci.yml)
 
 Register Python functions by name and run them. In development.
 
