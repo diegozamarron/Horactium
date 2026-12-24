@@ -1,7 +1,7 @@
 [project]
 name = "horactium"
 version = "0.1.0"
-description = "Resgister python function by name and run them. In development."
+description = "Register Python functions by name and run them. In development."
 readme = "README.md"
 authors = [
     { name = "Diego Zamarron", email = "diego@zamarron.com" }
