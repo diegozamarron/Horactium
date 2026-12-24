@@ -1,0 +1,14 @@
+[project]
+name = "horactium"
+version = "0.1.0"
+description = "Resgister python function by name and run them. In development."
+readme = "README.md"
+authors = [
+    { name = "Diego Zamarron", email = "diego@zamarron.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
