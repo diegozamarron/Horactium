@@ -1,3 +1,6 @@
+class TaskNotFound(Exception):
+    pass
+
 class TaskRegistry:
     def __init__(self):
         self._tasks = {}
@@ -6,4 +9,6 @@ class TaskRegistry:
         self._tasks[name] = function
 
     def run(self, name, *args, **kwargs):
+        if name not in self._tasks:
+            raise TaskNotFound(f"no task with name {name} found")
         return self._tasks[name](*args, **kwargs)
